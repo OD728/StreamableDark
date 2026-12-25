@@ -7,6 +7,8 @@
 
 Stylus checks this link for updates.
 
+Also on [UserStyles.world](https://userstyles.world/style/29286/default-slug).
+
 ## What it does
 
 - Switches Streamable's own theme colours (`--loop-*` variables) to dark, so the page background, titles, view count and footer turn dark together.
